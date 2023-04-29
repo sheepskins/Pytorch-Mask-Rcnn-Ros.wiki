@@ -14,7 +14,7 @@ This repository contains a ROS wrapper for the Pytorch implementation of Mask RC
 
 ```
 cd ~/catkin_ws/src
-git clone https://github.com/<username>/<repository>.git
+git clone git@github.com:sheepskins/Pytorch-Mask-Rcnn-Ros.git
 ```
 
 2. Build your catkin workspace:
