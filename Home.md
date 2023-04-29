@@ -1,10 +1,10 @@
 # ROS Wrapper for Pytorch Implementation of Mask RCNN
 
-This repository contains a ROS wrapper for the Pytorch implementation of Mask RCNN, a deep learning model for object detection and instance segmentation. The wrapper allows users to easily use the Mask RCNN model within a ROS environment.
+This repository contains a ROS wrapper for the Pytorch implementation of Mask RCNN, a deep-learning model for object detection and instance segmentation. The wrapper allows users to easily use the Mask RCNN model within a ROS environment.
 
 ## Requirements
 
-- ROS (tested on Kinetic and Melodic)
+- ROS (tested on Noetic)
 - Pytorch (tested on version 1.7.0)
 - torchvision (tested on version 0.8.1)
 
