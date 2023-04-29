@@ -38,6 +38,10 @@ The node subscribes to an RGB image topic and publishes a topic with the detecte
 
 Contributions to this project are welcome! If you find any issues or have any suggestions, please feel free to open an issue or pull request.
 
+## Contributors
+
+This project is heavily based on the Ros for Tensorflow 1 Mask RCNN by XXX and the Pytorch Mask RCNN implementation by XXX. 
+
 ## License
 
 This project is licensed under the BSD License - see the [LICENSE.md](LICENSE.md) file for details.
