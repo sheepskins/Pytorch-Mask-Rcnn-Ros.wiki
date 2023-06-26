@@ -26,13 +26,16 @@ catkin_make
 
 ## Usage
 
-To use the Mask RCNN model within a ROS environment, simply launch the `mask_rcnn_ros_node`:
+To use the Mask RCNN model within a ROS environment, launch the infer node or the infer service:
 
 ```
-roslaunch mask_rcnn_ros mask_rcnn_ros.launch
+rosrun mask_rcnn infer_service.py
+rosrun mask_rcnn infer_node.py
 ```
 
-The node subscribes to an RGB image topic and publishes a topic with the detected objects and their segmentations. You can modify the input and output topics in the launch file.
+The node subscribes to an RGB image topic and publishes a topic with the detected objects and their segmentations. You can modify the input and output topics in the python file.
+
+The service will take in an RGB image message and return the masks, labels and bounding boxes for any detection.
 
 ## Contributing
 
